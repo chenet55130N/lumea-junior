@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "Luméa Junior – Les aventures de Tiko",
+  "short_name": "Luméa Junior",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#173c42",
+  "theme_color": "#234d52",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
