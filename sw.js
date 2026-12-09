@@ -1,4 +1,4 @@
-const CACHE = 'lumea-junior-hd-v2-1-pwa-2';
+const CACHE = 'lumea-junior-hd-v2-2-pwa-1';
 const PREFIX = 'lumea-junior-';
 const ASSETS = ['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install', event => {event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(()=>self.skipWaiting()));});
